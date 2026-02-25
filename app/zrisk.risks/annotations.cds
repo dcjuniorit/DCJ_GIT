@@ -65,6 +65,10 @@ annotate service.Risks with @(
             Value : criticality,
         },
     ],
+    UI.SelectionFields : [
+        title,
+        miti.description,
+    ],
 );
 
 annotate service.Risks with {
@@ -95,5 +99,13 @@ annotate service.Risks with {
             },
         ],
     }
+};
+
+annotate service.Risks with {
+    title @Common.Label : '{i18n>Title}'
+};
+
+annotate service.Miti with {
+    description @Common.Label : '{i18n>Mitidescription}'
 };
 
