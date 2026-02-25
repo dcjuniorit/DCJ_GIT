@@ -1,0 +1,5 @@
+ID;title;prio;descr;impact;criticality;miti_ID
+f138753e-c595-48fc-b958-873106b5a9aa;CFR non-compliance;1;Recent restructuring might violate CFR code;2;3270;9baece06-ce64-408f-a0df-331b89841522
+ede6c8d3-f64a-4fde-a87c-2ed717bf2ca8;SLA violation with possible termination cause;2;descRepeated SLA violation on service delivery for two successive quartersr2914;3;2803;d0f76be7-7684-418b-9959-3ab18bc5d8ba
+590a2f56-7676-4299-87d9-cd8b4ad5a77f;Shipment violating export control;1;Violation of export and trade control with unauthorized downloads;2;3510;9baece06-ce64-408f-a0df-331b89841522
+18043e69-b4f9-4e69-8990-b57a41319464;DCJ teste;3;Descrição de Teste;5;9901;d0f76be7-7684-418b-9959-3ab18bc5d8ba
